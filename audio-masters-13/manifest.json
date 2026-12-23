@@ -1,0 +1,32 @@
+{
+ "archive": "audio-masters-13",
+ "base": "audio-masters-9",
+ "count": 3,
+ "note": "Lossless masters added or changed since the sets before this one. Release audio-masters-9 plus every add-on, later entries winning, is the full set. ACE-Step renders are not reproducible from their seed, so these files are the only copies.",
+ "files": [
+  {
+   "master": "sfx/cheer_whoo.flac",
+   "sha256": "37ad783ab0643b42d0d699614020953ddca4376712d12e55b90f2f5687c544d5",
+   "pcm_md5": "MD5=0c0db9ddca6b08cbc80b35046f6738fe",
+   "bytes": 126348,
+   "shipped_as": "public/audio/sfx/cheer_whoo.ogg",
+   "source": "freesound.org, CC0 1.0: 'Voice_Crowd_Small_Expression_Applause_Cheer_Stereo' by Nox_Sound (https://freesound.org/people/Nox_Sound/sounds/752709/) and 'Small applause' by Breviceps (https://freesound.org/people/Breviceps/sounds/462362/), built by launch_cheer/build.py"
+  },
+  {
+   "master": "stingers/launch.flac",
+   "sha256": "9421d905f9f39d54d848edddea7ac2cbc844fdbf0d27ad5de919b7241da33072",
+   "pcm_md5": "MD5=48c2493ac9c7887ad3bf82c37a588dfb",
+   "bytes": 434329,
+   "shipped_as": "public/audio/stingers/launch.ogg",
+   "source": "ACE-Step 1.5 (MIT code and weights; outputs usable commercially), XL-sft 4B + 4B planner, seed 25053, cut by launch_fanfare/screen.py"
+  },
+  {
+   "master": "stingers/launch_short.flac",
+   "sha256": "62aec866116348958833de914befed98ff83be8b8161f6074deb49708ed73ece",
+   "pcm_md5": "MD5=1c7dcf43301c5db368c76e390ea8f506",
+   "bytes": 244433,
+   "shipped_as": "public/audio/stingers/launch_short.ogg",
+   "source": "ACE-Step 1.5 (MIT code and weights; outputs usable commercially), XL-sft 4B + 4B planner, seed 25053, cut by launch_fanfare/screen.py"
+  }
+ ]
+}
