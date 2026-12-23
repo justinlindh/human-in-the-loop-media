@@ -1,0 +1,256 @@
+{
+ "archive": "audio-masters-10",
+ "base": "audio-masters-9",
+ "count": 31,
+ "note": "Lossless masters added or changed since the sets before this one. Release audio-masters-9 plus every add-on, later entries winning, is the full set. ACE-Step renders are not reproducible from their seed, so these files are the only copies.",
+ "files": [
+  {
+   "master": "stingers/feat.flac",
+   "sha256": "dddc7085994943c6c821beea6476019b7d84859f1f1de96a03b42f5576390ed0",
+   "pcm_md5": "MD5=b2f74897092289e03b06fa43c5ccf427",
+   "bytes": 46966,
+   "shipped_as": "public/audio/stingers/feat.ogg",
+   "source": "Kenney (kenney.nl), CC0 1.0: rpg-audio metalLatch and music-jingles SAX02"
+  },
+  {
+   "master": "ui/press.flac",
+   "sha256": "f57c136d65670e3684305395721307990055b48dbb09b3ccad96c89bc55b6430",
+   "pcm_md5": "MD5=79727e2574b556787cf19d04d281ead2",
+   "bytes": 9647,
+   "shipped_as": "public/audio/ui/press.ogg",
+   "source": "freesound.org 'UI Click Soft Tap' by Qvantor, CC0 1.0 (https://freesound.org/people/Qvantor/sounds/878237/), trimmed and filtered"
+  },
+  {
+   "master": "ui/press_main.flac",
+   "sha256": "70f097d689c1d084a527b84ba91f5465422774ffe46792742fe685e82784992d",
+   "pcm_md5": "MD5=d6c1b5faf00599a6fec50c2afed5e46a",
+   "bytes": 10305,
+   "shipped_as": "public/audio/ui/press_main.ogg",
+   "source": "the same tap lowered, layered with Kenney (kenney.nl) impact-sounds impactWood_light_002, CC0 1.0"
+  },
+  {
+   "master": "sfx/training/train_stat1_1.flac",
+   "sha256": "096702a5e044cba3ef2feccc6a1619bf1b22f241fe4d34e10f83c6b0b0ff0246",
+   "pcm_md5": "MD5=e5f29749942ad6bb34028aaa5467566c",
+   "bytes": 10334,
+   "shipped_as": "public/audio/sfx/training/train_stat1_1.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_stat2_1.flac",
+   "sha256": "6a1d39eafdb706f3d549d6b534c6261251251f40a93f8c0d7fa4b5e6753fd603",
+   "pcm_md5": "MD5=f4e858a9dfaa8dd95f951687e8f57648",
+   "bytes": 10306,
+   "shipped_as": "public/audio/sfx/training/train_stat2_1.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_stat3_1.flac",
+   "sha256": "75d2aeabd233d6d10df89da83ac4c6e6a70590bdb834758d0b08f8db7207a0be",
+   "pcm_md5": "MD5=75ae151235d4012d7cda5b8ca24fb434",
+   "bytes": 10376,
+   "shipped_as": "public/audio/sfx/training/train_stat3_1.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_stat1_2.flac",
+   "sha256": "e0a7265f222d9d06930f2fb8462270ec969205af3615fc090671d7842471f6f3",
+   "pcm_md5": "MD5=793f7767c3444075c8fbd860c2b0f381",
+   "bytes": 10310,
+   "shipped_as": "public/audio/sfx/training/train_stat1_2.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_stat2_2.flac",
+   "sha256": "8d3e5f97a04beaaebbd204325c520f01c1bd1aab9f081ea29131ec35e2bca7a1",
+   "pcm_md5": "MD5=093c0163a5d7bfb221a5cbba8db385d7",
+   "bytes": 10421,
+   "shipped_as": "public/audio/sfx/training/train_stat2_2.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_stat3_2.flac",
+   "sha256": "73948e5dd4e45ad71678486fb30eb5e1936dfbaca7e46dbe502cfd3c88d773aa",
+   "pcm_md5": "MD5=d0c50e8d0c442bc993f9aacdff7ff0e1",
+   "bytes": 10229,
+   "shipped_as": "public/audio/sfx/training/train_stat3_2.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_stat1_3.flac",
+   "sha256": "c9fc5c2c91daee99b7aa9ebea7f579a10c036567b94b19d512a81686132ad828",
+   "pcm_md5": "MD5=5d5d37262c3bdf3b4b95017d0af44bbb",
+   "bytes": 10389,
+   "shipped_as": "public/audio/sfx/training/train_stat1_3.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_stat2_3.flac",
+   "sha256": "ebd7615bff21c2f9c52f1bcdb3dc8406aeeed0deebbf3917a544dc34fd7cd701",
+   "pcm_md5": "MD5=5491654be4277094bf0bd275c4954627",
+   "bytes": 10264,
+   "shipped_as": "public/audio/sfx/training/train_stat2_3.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_stat3_3.flac",
+   "sha256": "65d85821e986bddfd741e287de61ef06cb9bad9d64e277c357df92782d679eb9",
+   "pcm_md5": "MD5=3f8c94e3c4d0d33bee026568d0e86e20",
+   "bytes": 10317,
+   "shipped_as": "public/audio/sfx/training/train_stat3_3.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_biggest_1.flac",
+   "sha256": "c07c40b5aab450ccccdd00b0e1f67b7251dee783aded2e33461c53b7ced82c2d",
+   "pcm_md5": "MD5=fcc5764b8c715ae49f56d1214dd0be1e",
+   "bytes": 13712,
+   "shipped_as": "public/audio/sfx/training/train_biggest_1.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_zero_1.flac",
+   "sha256": "a63e3aed0b3d67fb02ec62c6b778ac5d6c7acccdeb05d27c6c90f22216f79f81",
+   "pcm_md5": "MD5=82c72d4c7c8107bbb382a3fb5efc4793",
+   "bytes": 9553,
+   "shipped_as": "public/audio/sfx/training/train_zero_1.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_greeting_1.flac",
+   "sha256": "17c235216d5506ecc3059697c1f1a6d99b20dd0d03eea176caf2c25ff02f0215",
+   "pcm_md5": "MD5=7695f954fdaf6eced25bd0a5621ecf09",
+   "bytes": 22782,
+   "shipped_as": "public/audio/sfx/training/train_greeting_1.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_chord_1.flac",
+   "sha256": "e0e0af6094c999232be05c923ac64f90278d1786e1f82fb5d24e524cd4c8c75a",
+   "pcm_md5": "MD5=d863b2501cdb9f9e8cdf0c2de6991097",
+   "bytes": 26817,
+   "shipped_as": "public/audio/sfx/training/train_chord_1.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_biggest_2.flac",
+   "sha256": "888a72b6050c9742776b7befeec8ebbb845c52e2776fcbe0d2b9425626e7b81f",
+   "pcm_md5": "MD5=39ba3fb3b56a5e022ba43d306198db27",
+   "bytes": 13629,
+   "shipped_as": "public/audio/sfx/training/train_biggest_2.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_zero_2.flac",
+   "sha256": "99448d5ffe92ad446263faaefc9c875a00bea6eea76cea8e2fffac9751006f34",
+   "pcm_md5": "MD5=c271e96119e51904ddca3e86f5c1b1f6",
+   "bytes": 9530,
+   "shipped_as": "public/audio/sfx/training/train_zero_2.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_greeting_2.flac",
+   "sha256": "00477b7314e83d45fac5857100ec7d55a5ff8488fdf8bbbb7567bb959d385fa6",
+   "pcm_md5": "MD5=8933195781d84c9c5a756df15f9785da",
+   "bytes": 23705,
+   "shipped_as": "public/audio/sfx/training/train_greeting_2.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_chord_2.flac",
+   "sha256": "d940272121734101466bfde25af8d0ee2d5a94c0031185a363c80911a8a48f38",
+   "pcm_md5": "MD5=3d921b6e9390fd6416a789cd4be5811a",
+   "bytes": 27709,
+   "shipped_as": "public/audio/sfx/training/train_chord_2.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_biggest_3.flac",
+   "sha256": "f285e6a75b82f5ec347e12c0ab6ade01c9aab4f5efa470d9ae325bf5e1803462",
+   "pcm_md5": "MD5=7eb94ef8b38d5aed37d06d865ebd8c97",
+   "bytes": 13665,
+   "shipped_as": "public/audio/sfx/training/train_biggest_3.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_zero_3.flac",
+   "sha256": "6924af0230f5c44f3e90a1ead4610014a4b19b6b395dc50947c1252a0af2d548",
+   "pcm_md5": "MD5=8db7ee022d6f85fa3fdd163e1704da29",
+   "bytes": 9558,
+   "shipped_as": "public/audio/sfx/training/train_zero_3.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_greeting_3.flac",
+   "sha256": "c2a1b4c591e6c526bd3ff2711d9ec33230464c97f64684a65513e09228e077c0",
+   "pcm_md5": "MD5=24b756689ac16c3758f0e927d1c72e3b",
+   "bytes": 23056,
+   "shipped_as": "public/audio/sfx/training/train_greeting_3.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_chord_3.flac",
+   "sha256": "f5e863cf3527d3c09f658486ba3cb4830c09794d6a867450383ea3cee71aca50",
+   "pcm_md5": "MD5=380e47643ac51a2534a31d5066863cb5",
+   "bytes": 27016,
+   "shipped_as": "public/audio/sfx/training/train_chord_3.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_held_1.flac",
+   "sha256": "1430fc14dd33975b61d9797d3e81d48dce37eeac2f61c74683db402f134be4c0",
+   "pcm_md5": "MD5=7926f2225b51ba802aa2bf215022f496",
+   "bytes": 36000,
+   "shipped_as": "public/audio/sfx/training/train_held_1.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_held_2.flac",
+   "sha256": "0a8b186523a9d2bc26a33f6a07336c184377ceffe5a1b5ee060d03d780ea7253",
+   "pcm_md5": "MD5=ac891546b16bbe2ae72e6b7fdcbfd0b3",
+   "bytes": 35226,
+   "shipped_as": "public/audio/sfx/training/train_held_2.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_breakthrough.flac",
+   "sha256": "04ceff0a42a223e03dc0d37704035ad321e7ca2513c0a28d6e20943c9e090ff6",
+   "pcm_md5": "MD5=d541cbd1b72323d7f42b433999caf49e",
+   "bytes": 72502,
+   "shipped_as": "public/audio/sfx/training/train_breakthrough.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_idea.flac",
+   "sha256": "ec2a52f85b4b79201b4a100a3056a5d0f5f41ef806ca21b6fd9018e8aa59445b",
+   "pcm_md5": "MD5=35b454be6aec2e226379925082e26a73",
+   "bytes": 23219,
+   "shipped_as": "public/audio/sfx/training/train_idea.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_loop_course.flac",
+   "sha256": "13aa89dd3e6b46c70ca9ce20dbfd97a84e7026155eb70729858f2d4c728fda4d",
+   "pcm_md5": "MD5=2b60951f429c3d36eb6ab30ed29f2a1a",
+   "bytes": 131083,
+   "shipped_as": "public/audio/sfx/training/train_loop_course.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_loop_workshop.flac",
+   "sha256": "734e7b83b4d2577e069517ee1c31c092f92a978afde4182286fab8a1aaaacc53",
+   "pcm_md5": "MD5=90e032000819ac9dc606b40febc3c97a",
+   "bytes": 138769,
+   "shipped_as": "public/audio/sfx/training/train_loop_workshop.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  },
+  {
+   "master": "sfx/training/train_loop_conference.flac",
+   "sha256": "be661c4fff7a2c0bf38e8c357f411f9fa929c9b30d8593c0e506eb1a2b2353dc",
+   "pcm_md5": "MD5=aa70ea3cd6534e8ab09ea5cb815ff5f0",
+   "bytes": 108526,
+   "shipped_as": "public/audio/sfx/training/train_loop_conference.ogg",
+   "source": "built by training_2252/build_set.py from CC0 recordings and the game's own voice files; sources in public/audio/LICENSES.md"
+  }
+ ]
+}
