@@ -1,0 +1,88 @@
+{
+ "archive": "audio-masters-14",
+ "base": "audio-masters-9",
+ "count": 10,
+ "note": "Lossless masters added or changed since the sets before this one. Release audio-masters-9 plus every add-on, later entries winning, is the full set. ACE-Step renders are not reproducible from their seed, so these files are the only copies.",
+ "files": [
+  {
+   "master": "stingers/launch.flac",
+   "sha256": "d3ca7890d4e72f9a185717b9900021dfc8d2bc30802e17d51e95dbe9fe26177a",
+   "pcm_md5": "MD5=dd6b61d368bb07b8da283ce1bad22cf0",
+   "bytes": 501695,
+   "shipped_as": "public/audio/stingers/launch.ogg",
+   "source": "ACE Music V1 Flash (local), seed 40002"
+  },
+  {
+   "master": "stingers/launch_short.flac",
+   "sha256": "15d66908170704aeb3f3691496e0573b81513dad1b9876dcc0931fe87f03c5f0",
+   "pcm_md5": "MD5=aedf3f72e32d139f23c896acfd229a35",
+   "bytes": 238276,
+   "shipped_as": "public/audio/stingers/launch_short.ogg",
+   "source": "ACE Music V1 Flash (local), seed 40002"
+  },
+  {
+   "master": "stingers/era.flac",
+   "sha256": "3a96848fd59929555fceb7c1a4a7a190ef2878980f99afb352a40ae6294a25df",
+   "pcm_md5": "MD5=e70048f4e74bfe4173d5af614c6878c8",
+   "bytes": 1214049,
+   "shipped_as": "public/audio/stingers/era.ogg",
+   "source": "ACE-Step 1.5 (MIT code and weights; outputs usable commercially), XL-sft 4B + 4B planner, seed 40008"
+  },
+  {
+   "master": "stingers/era_dotcom.flac",
+   "sha256": "767896a3b5a893efe83bd679da888585982339844881952871a31b0d957de2e5",
+   "pcm_md5": "MD5=f90e4dcf3992fd5f5475ee0a08015c69",
+   "bytes": 1122679,
+   "shipped_as": "public/audio/stingers/era_dotcom.ogg",
+   "source": "ACE Music V1 Flash (local), seed 41003"
+  },
+  {
+   "master": "stingers/office.flac",
+   "sha256": "dd5aef15dfe4455450d649e53862e7c127577aea51b2376f15928b52f1df5c11",
+   "pcm_md5": "MD5=529a553273e8c273fe290e540fba36ca",
+   "bytes": 824894,
+   "shipped_as": "public/audio/stingers/office.ogg",
+   "source": "ACE Music V1 Flash (local), seed 41001"
+  },
+  {
+   "master": "stingers/win.flac",
+   "sha256": "5efeb44e4d3e83bc808d3875c43edd03a46da6fc5643d36d3bc651d51c85e2ee",
+   "pcm_md5": "MD5=0ec13aa987894ef82b1c1b01a7c7b17b",
+   "bytes": 2002615,
+   "shipped_as": "public/audio/stingers/win.ogg",
+   "source": "ACE Music V1 Flash (local), seed 41002"
+  },
+  {
+   "master": "stingers/gameover.flac",
+   "sha256": "00c6f67dec7c277e3d9d8fcfdad4b007aae983c0b48950970fdc6ec79004ef87",
+   "pcm_md5": "MD5=697cabfdebba407cedb0096d9361ad27",
+   "bytes": 1693958,
+   "shipped_as": "public/audio/stingers/gameover.ogg",
+   "source": "ACE Music V1 Flash (local), seed 40009"
+  },
+  {
+   "master": "music/classic/d_full.flac",
+   "sha256": "3e0200727fd2fc5140acc080d92a203e753e07d82ff21a90fdcc0028e10bae0b",
+   "pcm_md5": "MD5=2f6e73f398f0ddf7571be808125224e0",
+   "bytes": 6187108,
+   "shipped_as": "public/audio/music/classic/d_full.ogg",
+   "source": "ACE Music V1 Flash (local), seed 40001"
+  },
+  {
+   "master": "sfx/red_tick.flac",
+   "sha256": "71e443166ee9edf675af478e6c5625693ef41cfbb192eb0bde36b0bf9a172670",
+   "pcm_md5": "MD5=bc6bbc62ec0ae2e8cfd8f11cc9e6429f",
+   "bytes": 11943,
+   "shipped_as": "public/audio/sfx/red_tick.ogg",
+   "source": "freesound.org 'single-tick.wav' by DeltaCode, CC0 1.0 (https://freesound.org/people/DeltaCode/sounds/668355/), silence trimmed, level set"
+  },
+  {
+   "master": "sfx/red_tock.flac",
+   "sha256": "75c30b4fd410a0f235abc4a04c1655cc73db30d82cc9bd3b6439746346eabf22",
+   "pcm_md5": "MD5=49acee20129131f1485ce23bb39bcde4",
+   "bytes": 20858,
+   "shipped_as": "public/audio/sfx/red_tock.ogg",
+   "source": "freesound.org 'clock_tickC_reversed-bass_trebble-boosted' by Mohagged, CC0 1.0 (https://freesound.org/people/Mohagged/sounds/810939/), silence trimmed, level set"
+  }
+ ]
+}
