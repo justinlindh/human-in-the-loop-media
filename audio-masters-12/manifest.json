@@ -1,0 +1,16 @@
+{
+ "archive": "audio-masters-12",
+ "base": "audio-masters-9",
+ "count": 1,
+ "note": "Lossless masters added or changed since the sets before this one. Release audio-masters-9 plus every add-on, later entries winning, is the full set. ACE-Step renders are not reproducible from their seed, so these files are the only copies.",
+ "files": [
+  {
+   "master": "sfx/launch_press.flac",
+   "sha256": "e996283503ae32d03153e2d724f2b8d978c522806b831c23a91db11992403552",
+   "pcm_md5": "MD5=3abed777b0a06f9021945a9ee784ff06",
+   "bytes": 19960,
+   "shipped_as": "public/audio/sfx/launch_press.ogg",
+   "source": "freesound.org, CC0 1.0: 'switching_a_rattling_lever_with_room_ambience.wav' by mediatheksuche (https://freesound.org/people/mediatheksuche/sounds/623712/) and 'jp_lightswitch02.wav' by JPolito (https://freesound.org/people/JPolito/sounds/391699/), built by launch_press/build.py"
+  }
+ ]
+}
