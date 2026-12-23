@@ -1,0 +1,56 @@
+{
+ "archive": "audio-masters-11",
+ "base": "audio-masters-9",
+ "count": 6,
+ "note": "Lossless masters added or changed since the sets before this one. Release audio-masters-9 plus every add-on, later entries winning, is the full set. ACE-Step renders are not reproducible from their seed, so these files are the only copies.",
+ "files": [
+  {
+   "master": "ui/bead_4.flac",
+   "sha256": "938cd5031272f51549a2aecf036e5308c9d86ae7a4df409602af4c47b8894932",
+   "pcm_md5": "MD5=1adefac5fe0b483a47694043d6cc8a69",
+   "bytes": 10324,
+   "shipped_as": "public/audio/ui/bead_4.ogg",
+   "source": "freesound.org 'Woodblock-soft.wav' by hollandm, CC0 1.0 (https://freesound.org/people/hollandm/sounds/692828/), built by beads/build.py"
+  },
+  {
+   "master": "ui/bead_5.flac",
+   "sha256": "907215992f2aaa78f8d5bc36adba5f0b1fd5c53df1af9ac15fc079b19147a680",
+   "pcm_md5": "MD5=f29c20b0fb81d221f85b4a163499c386",
+   "bytes": 10446,
+   "shipped_as": "public/audio/ui/bead_5.ogg",
+   "source": "freesound.org 'Woodblock-soft.wav' by hollandm, CC0 1.0 (https://freesound.org/people/hollandm/sounds/692828/), built by beads/build.py"
+  },
+  {
+   "master": "ui/bead_3.flac",
+   "sha256": "6f7c0afafbda378d719e6ca2800e3d66298b9f4cac5b2c270bb18587aa555c46",
+   "pcm_md5": "MD5=f06bbd889e3d864cab98f37f17877d1a",
+   "bytes": 10485,
+   "shipped_as": "public/audio/ui/bead_3.ogg",
+   "source": "freesound.org 'Woodblock-soft.wav' by hollandm, CC0 1.0 (https://freesound.org/people/hollandm/sounds/692828/), built by beads/build.py"
+  },
+  {
+   "master": "ui/bead_1.flac",
+   "sha256": "a91ce1e6f7ffab9524604d0a40bc52cf4ed6355408a9996fb88aa758dfa0330b",
+   "pcm_md5": "MD5=269e393ddd127ba26072da69b62ce2dc",
+   "bytes": 10443,
+   "shipped_as": "public/audio/ui/bead_1.ogg",
+   "source": "freesound.org 'Woodblock-soft.wav' by hollandm, CC0 1.0 (https://freesound.org/people/hollandm/sounds/692828/), built by beads/build.py"
+  },
+  {
+   "master": "ui/bead_2.flac",
+   "sha256": "bd3608d06b302af18baa723b3187583edae64e9e66077bf14cb82bd0c4959f39",
+   "pcm_md5": "MD5=9f1f2dd594d8caccd8029a21db5f5f96",
+   "bytes": 10346,
+   "shipped_as": "public/audio/ui/bead_2.ogg",
+   "source": "freesound.org 'Woodblock-soft.wav' by hollandm, CC0 1.0 (https://freesound.org/people/hollandm/sounds/692828/), built by beads/build.py"
+  },
+  {
+   "master": "ui/bead_drop.flac",
+   "sha256": "7968a844d4623b93deb6a35b24fca5d8d274db16b0bd2ebb349c99cc78b6ae08",
+   "pcm_md5": "MD5=c392e4d43117d0427b6a690c191edc25",
+   "bytes": 11478,
+   "shipped_as": "public/audio/ui/bead_drop.ogg",
+   "source": "freesound.org 'Woodblock-soft.wav' by hollandm, CC0 1.0 (https://freesound.org/people/hollandm/sounds/692828/), built by beads/build.py"
+  }
+ ]
+}
