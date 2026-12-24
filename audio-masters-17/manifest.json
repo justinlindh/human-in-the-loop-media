@@ -1,0 +1,40 @@
+{
+ "archive": "audio-masters-17",
+ "base": "audio-masters-9",
+ "count": 4,
+ "note": "Lossless masters added or changed since the sets before this one. Release audio-masters-9 plus every add-on, later entries winning, is the full set. ACE-Step renders are not reproducible from their seed, so these files are the only copies.",
+ "files": [
+  {
+   "master": "sfx/office/agent_desk.flac",
+   "sha256": "76be61d29c3dce0263725ca7a736509024f02d8a61b89c28c636556949ba2b76",
+   "pcm_md5": "MD5=f018f76ec0712dce67f6809b52fd5f45",
+   "bytes": 39465,
+   "shipped_as": "public/audio/sfx/office/agent_desk.ogg",
+   "source": "Stable Audio 3 Small SFX (Stability AI Community License), trimmed and layered"
+  },
+  {
+   "master": "sfx/office/agent_in.flac",
+   "sha256": "670c2906bc37cf05f6e28573ac8b9f0a70483a739adff4cc6434a2a258dbb8f4",
+   "pcm_md5": "MD5=ea76c994aca57a97c541c66bf06d298f",
+   "bytes": 69622,
+   "shipped_as": "public/audio/sfx/office/agent_in.ogg",
+   "source": "Stable Audio 3 Small SFX (Stability AI Community License), trimmed and layered"
+  },
+  {
+   "master": "sfx/office/agent_out.flac",
+   "sha256": "21867b8016e20695fd465b56250121c0dadefa11887e0a1d88c155bc8221929d",
+   "pcm_md5": "MD5=072c98551598a56474f4fdcb1f84cb0e",
+   "bytes": 46272,
+   "shipped_as": "public/audio/sfx/office/agent_out.ogg",
+   "source": "Stable Audio 3 Small SFX (Stability AI Community License), trimmed and layered"
+  },
+  {
+   "master": "sfx/office/agent_typing.flac",
+   "sha256": "40348b0d876c3b5ca6a78a4ca213a864834882d6313bf01664f23b49a7c35836",
+   "pcm_md5": "MD5=c598bce6d576045ec012494d9027db0c",
+   "bytes": 670045,
+   "shipped_as": "public/audio/sfx/office/agent_typing.ogg",
+   "source": "freesound.org 'typing on laptop keyboard reverb 2.wav' by Sorinious_Genious, CC0 1.0 (https://freesound.org/people/Sorinious_Genious/sounds/561104/)"
+  }
+ ]
+}
