@@ -1,0 +1,16 @@
+{
+ "archive": "audio-masters-16",
+ "base": "audio-masters-9",
+ "count": 1,
+ "note": "Lossless masters added or changed since the sets before this one. Release audio-masters-9 plus every add-on, later entries winning, is the full set. ACE-Step renders are not reproducible from their seed, so these files are the only copies.",
+ "files": [
+  {
+   "master": "moments/y2k_clock.flac",
+   "sha256": "65e84dc12a578e3c297b525cc8643c3b4dfa0bb4b848e915961e31ab180e0599",
+   "pcm_md5": "MD5=f20e0b779a3ba0e9115dab0f7e91c269",
+   "bytes": 719893,
+   "shipped_as": "public/audio/moments/y2k_clock.ogg",
+   "source": "freesound.org 'Tick Tock' by StarNinjas37, CC0 1.0 (https://freesound.org/people/StarNinjas37/sounds/547305/), over a Stable Audio 3 Small SFX drone, seed 0"
+  }
+ ]
+}
