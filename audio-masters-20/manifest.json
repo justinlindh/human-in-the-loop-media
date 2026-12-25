@@ -1,0 +1,80 @@
+{
+ "archive": "audio-masters-20",
+ "base": "audio-masters-9",
+ "count": 9,
+ "note": "Lossless masters added or changed since the sets before this one. Release audio-masters-9 plus every add-on, later entries winning, is the full set. ACE-Step renders are not reproducible from their seed, so these files are the only copies.",
+ "files": [
+  {
+   "master": "sfx/scene_treehouse.flac",
+   "sha256": "cd194453694719c40ae669ae3e087293ccb418022e9641d8151a53c5f7ce6eea",
+   "pcm_md5": "MD5=47dd6c042de78bd1dfe5957cb00fabd6",
+   "bytes": 699436,
+   "shipped_as": "public/audio/sfx/scene_treehouse.ogg",
+   "source": "freesound.org, CC0 1.0: hollandm (692828), Reitanna (235165), amoyssiadis (397673), qubodup (802595), falcospizaetus (489941), milcahrawr (622150), Streety (26349)"
+  },
+  {
+   "master": "sfx/scene_heart.flac",
+   "sha256": "3554fb63f04642f9e7159b819134fd29a7114a87e6be0425589a4465717362d3",
+   "pcm_md5": "MD5=66031e23ef00d362f2237a78e7f3c0b7",
+   "bytes": 537565,
+   "shipped_as": "public/audio/sfx/scene_heart.ogg",
+   "source": "freesound.org, CC0 1.0: monte32 (405114), Macif (207824), NoisyRedFox (742356), Keskaowl (507730), florian_reinke (63532), JappeHallunken (501300), Streety (26349); heartbeat from Stable Audio 3 Small SFX (Stability AI Community License)"
+  },
+  {
+   "master": "sfx/scene_lighthouse.flac",
+   "sha256": "2fbc1355948ebec8f8e52486be517f74dba132f63b45e6a1a78683a63dd7187a",
+   "pcm_md5": "MD5=3a4d19036a539cd27279f58b2b44ed3a",
+   "bytes": 708272,
+   "shipped_as": "public/audio/sfx/scene_lighthouse.ogg",
+   "source": "freesound.org, CC0 1.0: Sorinious_Genious (561119, 561089), tbrook (348225), Philip_Berger (788643), danlucaz (500283), Kinoton (351430), ceoux (338197), qubodup (873835), Streety (26349); beam sweep from Stable Audio 3 Small SFX (Stability AI Community License)"
+  },
+  {
+   "master": "sfx/scene_lighthouse_cheer.flac",
+   "sha256": "b3369711148f5d6952e4f081b09a2fe534bd7a648df7f8dab65264f09ab951f5",
+   "pcm_md5": "MD5=2a98dc102b8ab9bdcaf403b02195efca",
+   "bytes": 96959,
+   "shipped_as": "public/audio/sfx/scene_lighthouse_cheer.ogg",
+   "source": "freesound.org, CC0 1.0: melisandepope (572603, 557125), Reitanna (241487)"
+  },
+  {
+   "master": "sfx/step_pop.flac",
+   "sha256": "40fcce628b59aa57ae8d4b33a927ae571f8d0dfbb6526ac91306fd4c059fb0ed",
+   "pcm_md5": "MD5=8d728ab35e19b66bf177427a6f271904",
+   "bytes": 92601,
+   "shipped_as": "public/audio/sfx/step_pop.ogg",
+   "source": "freesound.org, CC0 1.0: Macif (207824), hollandm (691907), Streety (26349)"
+  },
+  {
+   "master": "sfx/step_cheer_fem_1.flac",
+   "sha256": "e9e7b9b43f4d7417b6e8d20c5ec438b8fc3bb33369cd8c1d80b218935f206152",
+   "pcm_md5": "MD5=2654fb79ebef0904e24a01ef1ba7692e",
+   "bytes": 55957,
+   "shipped_as": "public/audio/sfx/step_cheer_fem_1.ogg",
+   "source": "freesound.org 'VOXWoo01' by melisandepope, CC0 1.0 (https://freesound.org/people/melisandepope/sounds/572603/)"
+  },
+  {
+   "master": "sfx/step_cheer_fem_2.flac",
+   "sha256": "d1a34d25a6ee2f693b6c81a10af16c7f133d83c059ff0c77571cc3134cabff82",
+   "pcm_md5": "MD5=58274a10cbd91ba5aca7858256951e97",
+   "bytes": 86965,
+   "shipped_as": "public/audio/sfx/step_cheer_fem_2.ogg",
+   "source": "freesound.org 'yay' by Reitanna, CC0 1.0 (https://freesound.org/people/Reitanna/sounds/241487/)"
+  },
+  {
+   "master": "sfx/step_cheer_masc_1.flac",
+   "sha256": "52ed597b7c7c00c4d3dfb24638ad59a25f0ac1095994ec812cc8fe6174c8d9d4",
+   "pcm_md5": "MD5=716a21772683f5b7912daf85495135c2",
+   "bytes": 60306,
+   "shipped_as": "public/audio/sfx/step_cheer_masc_1.ogg",
+   "source": "freesound.org 'MaleVoiceWoohoo' by melisandepope, CC0 1.0 (https://freesound.org/people/melisandepope/sounds/557125/)"
+  },
+  {
+   "master": "sfx/step_cheer_masc_2.flac",
+   "sha256": "f45cda704d937287a503238ac21e378261bd7ec580568dd5edf1d88d1f5ab556",
+   "pcm_md5": "MD5=040882d085e935e44d2fdc40b72be9dc",
+   "bytes": 64138,
+   "shipped_as": "public/audio/sfx/step_cheer_masc_2.ogg",
+   "source": "freesound.org 'Joyful - Wouhouh' by Sadiquecat, CC0 1.0 (https://freesound.org/people/Sadiquecat/sounds/801291/)"
+  }
+ ]
+}
