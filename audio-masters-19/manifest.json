@@ -1,0 +1,56 @@
+{
+ "archive": "audio-masters-19",
+ "base": "audio-masters-9",
+ "count": 6,
+ "note": "Lossless masters added or changed since the sets before this one. Release audio-masters-9 plus every add-on, later entries winning, is the full set. ACE-Step renders are not reproducible from their seed, so these files are the only copies.",
+ "files": [
+  {
+   "master": "sfx/rocket_beep.flac",
+   "sha256": "3c6fd000dcb4855eef459ef8feac65341f7a8e6c19a19ee6d08afdb480925878",
+   "pcm_md5": "MD5=b325529f5e10cace9d9090822a7bb61f",
+   "bytes": 29086,
+   "shipped_as": "public/audio/sfx/rocket_beep.ogg",
+   "source": "freesound.org 'Microwave oven beeps' by TRP, CC0 1.0 (https://freesound.org/people/TRP/sounds/572534/)"
+  },
+  {
+   "master": "sfx/rocket_launch.flac",
+   "sha256": "598c2a1900c2bfd513ec671b02804945e09aa3aaca94d9370e9c7bbdca25a7c1",
+   "pcm_md5": "MD5=0289ce2b06489febdd01f0364ae64136",
+   "bytes": 300556,
+   "shipped_as": "public/audio/sfx/rocket_launch.ogg",
+   "source": "freesound.org 'Rocket Launch' by qubodup, CC0 1.0 (https://freesound.org/people/qubodup/sounds/840511/), with Stable Audio 3 Small SFX rumble and whoosh"
+  },
+  {
+   "master": "sfx/rocket_cable.flac",
+   "sha256": "bd13deb88378b1f41f18f5f814d9938adbc567579f6df76dac0c410e7806a22c",
+   "pcm_md5": "MD5=bc858c7d453ddbaa89b195a22956914a",
+   "bytes": 81446,
+   "shipped_as": "public/audio/sfx/rocket_cable.ogg",
+   "source": "freesound.org 'Stretch - Medium' by NearTheAtmoshphere, CC0 1.0 (https://freesound.org/people/NearTheAtmoshphere/sounds/676987/)"
+  },
+  {
+   "master": "sfx/rocket_powerdown.flac",
+   "sha256": "eca52ccaff5c8ba9448808c64b0a3752cc27be86d3b7f6058e66a086a55dcac2",
+   "pcm_md5": "MD5=71d5752e71ffa29cba2db34a7aa00c70",
+   "bytes": 176249,
+   "shipped_as": "public/audio/sfx/rocket_powerdown.ogg",
+   "source": "freesound.org 'Power Cord Unplug 1_2' by Joao_Janz (477641) and 'Vacuum Cleaner' by AO-SoundPawz (542149), CC0 1.0"
+  },
+  {
+   "master": "sfx/rocket_thud.flac",
+   "sha256": "c591b541aa04417b61b0e660879d6a135b65b84c67e8cf60288807b2e98420a4",
+   "pcm_md5": "MD5=fba258aa822cb8da15bd713a506be6f1",
+   "bytes": 54991,
+   "shipped_as": "public/audio/sfx/rocket_thud.ogg",
+   "source": "freesound.org 'Box Falling Down' by danlucaz, CC0 1.0 (https://freesound.org/people/danlucaz/sounds/500283/)"
+  },
+  {
+   "master": "sfx/rocket_popper.flac",
+   "sha256": "d826d1fbdf8b8e5b3cfe3ba16826181dcb4e50485ecde65e6845e0914c17bf06",
+   "pcm_md5": "MD5=2112905ae4792e2c007f6f0d525e47c1",
+   "bytes": 51131,
+   "shipped_as": "public/audio/sfx/rocket_popper.ogg",
+   "source": "freesound.org 'partypopper' by Streety, CC0 1.0 (https://freesound.org/people/Streety/sounds/26349/)"
+  }
+ ]
+}
